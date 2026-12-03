@@ -1,0 +1,8 @@
+cadquery
+gmsh
+numpy
+scipy
+ezdxf
+reportlab
+matplotlib
+streamlit
